@@ -1,4 +1,4 @@
-name: Build Meteor Green Sky
+name: .Build Meteor Green Sky
 
 on:
   push:
